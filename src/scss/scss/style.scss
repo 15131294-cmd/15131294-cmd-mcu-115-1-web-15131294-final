@@ -1,0 +1,26 @@
+// 樣式總入口
+@use "variable" as *;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-main;
+  line-height: 1.6;
+  color: $navy;
+  background-color: $white;
+}
+
+a {
+  color: $navy;
+
+  &:hover {
+    color: $sky;
+  }
+}
+
+img {
+  max-width: 100%;
+}
