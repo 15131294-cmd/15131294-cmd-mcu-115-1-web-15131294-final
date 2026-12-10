@@ -4,11 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>簡嫚均｜個人作品集</title>
+    <link rel="stylesheet" href="css/style.min.css" />
   </head>
   <body>
     <!-- 導覽列 -->
     <header id="header">
       <a href="#home">簡嫚均</a>
+      <button id="menu-button" type="button" aria-label="開啟選單">☰</button>
       <nav>
         <ul>
           <li><a href="#home">Home</a></li>
@@ -16,39 +18,40 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li><a href="#" data-link="resume">Download Resume</a></li>
         </ul>
       </nav>
-      <!-- TODO: 之後放上履歷 PDF 的路徑 -->
-      <a href="#">Download Resume</a>
     </header>
 
     <main>
       <!-- 首頁 -->
       <section id="home">
-        <link rel="stylesheet" href="css/style.min.css" />
         <img src="images/avatar.svg" alt="簡嫚均的頭像" />
         <h1>Hi, I'm 簡嫚均</h1>
         <p>銘傳大學資訊管理學系學生</p>
         <p>正在學習程式設計與網頁開發。</p>
-        <a href="https://github.com/15131294-cmd" target="_blank">GitHub</a>
-        <a href="mailto:15131294@me.mcu.edu.tw">Email</a>
-        <a href="#">Download Resume</a>
+        <a href="#" data-link="github" target="_blank">GitHub</a>
+        <a href="#" data-link="email">Email</a>
+        <a href="#" data-link="resume">Download Resume</a>
       </section>
 
       <!-- 關於我：步驟 9 補內容 -->
-      <section id="about"></section>
+      <section id="about"><h2>About</h2></section>
 
       <!-- 技術：步驟 10 補內容 -->
-      <section id="skills"></section>
+      <section id="skills"><h2>Skills</h2></section>
 
       <!-- 作品集：步驟 11 補內容 -->
-      <section id="portfolio"></section>
+      <section id="portfolio"><h2>Portfolio</h2></section>
 
       <!-- 聯絡：步驟 14 補內容（最後做，最簡單版） -->
-      <section id="contact"></section>
+      <section id="contact"><h2>Contact</h2></section>
     </main>
 
     <!-- 頁尾：步驟 12 補內容 -->
     <footer id="footer"></footer>
+
+    <script src="config.js"></script>
+    <script src="main.js"></script>
   </body>
 </html>

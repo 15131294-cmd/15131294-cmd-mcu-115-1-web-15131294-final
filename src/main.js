@@ -1,0 +1,57 @@
+const header = document.querySelector("#header");
+const menuButton = document.querySelector("#menu-button");
+const navLinks = document.querySelectorAll("#header nav a");
+const sections = document.querySelectorAll("main section");
+
+// 1. 套用 config.js 的連結
+document.querySelectorAll('[data-link="github"]').forEach((link) => {
+  link.href = CONFIG.github;
+});
+
+document.querySelectorAll('[data-link="email"]').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    prompt("Email（按 Ctrl + C 複製）", CONFIG.email);
+  });
+});
+
+document.querySelectorAll('[data-link="resume"]').forEach((link) => {
+  if (CONFIG.resume) {
+    link.href = CONFIG.resume;
+    link.download = "";
+  } else {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      alert("Resume Coming Soon");
+    });
+  }
+});
+
+// 2. 手機選單：按 ☰ 開關，點項目後收起
+menuButton.addEventListener("click", () => {
+  header.classList.toggle("open");
+});
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    header.classList.remove("open");
+  });
+});
+
+// 3. 捲動時，標示目前所在的區塊
+function updateNav() {
+  let currentId = "home";
+
+  sections.forEach((section) => {
+    if (section.getBoundingClientRect().top <= window.innerHeight / 3) {
+      currentId = section.id;
+    }
+  });
+
+  navLinks.forEach((link) => {
+    link.classList.toggle("active", link.hash === "#" + currentId);
+  });
+}
+
+window.addEventListener("scroll", updateNav);
+updateNav();

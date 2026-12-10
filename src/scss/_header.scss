@@ -1,0 +1,55 @@
+// 導覽列：先做能操作的版本，步驟 7 再美化
+@use "variable" as *;
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 24px;
+  background-color: $white;
+
+  ul {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  nav a.active {
+    color: $sky;
+    font-weight: bold;
+  }
+}
+
+#menu-button {
+  display: none; // 電腦版不顯示 ☰
+}
+
+// 手機版
+@media (max-width: 767px) {
+  #menu-button {
+    display: block;
+  }
+
+  #header {
+    nav {
+      display: none;
+      width: 100%;
+    }
+
+    ul {
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    &.open nav {
+      display: block;
+    }
+  }
+}

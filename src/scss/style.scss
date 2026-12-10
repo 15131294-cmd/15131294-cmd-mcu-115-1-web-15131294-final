@@ -1,8 +1,13 @@
 // 樣式總入口
 @use "variable" as *;
+@use "header";
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -11,6 +16,11 @@ body {
   line-height: 1.6;
   color: $navy;
   background-color: $white;
+}
+
+section {
+  min-height: 100vh;
+  padding: 80px 24px 24px;
 }
 
 a {
