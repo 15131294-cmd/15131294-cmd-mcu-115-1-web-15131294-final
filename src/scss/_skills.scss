@@ -1,0 +1,44 @@
+// 技術
+@use "variable" as *;
+
+#skills h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+// 兩欄以上排列，太窄時變一欄
+#skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px 48px;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+// 百分比條
+.skill-bar {
+  height: 10px;
+  overflow: hidden;
+  background-color: rgba($navy, 0.1);
+  border-radius: 5px;
+
+  div {
+    width: 0;
+    height: 100%;
+    background-color: $sky;
+    transition: width 1s;
+  }
+}
+
+#skill-list.show .skill-bar div {
+  width: var(--level);
+}

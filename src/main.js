@@ -58,3 +58,26 @@ function updateNav() {
 
 window.addEventListener("scroll", updateNav);
 updateNav();
+
+// 4. 依 config.js 產生技能與百分比條
+const skillList = document.querySelector("#skill-list");
+
+CONFIG.skills.forEach((skill) => {
+  const item = document.createElement("li");
+  item.innerHTML = `
+    <div class="skill-title">
+      <span>${skill.name}</span>
+      <span>${skill.level}%</span>
+    </div>
+    <div class="skill-bar">
+      <div style="--level: ${skill.level}%"></div>
+    </div>`;
+  skillList.appendChild(item);
+});
+
+// 技能區進入畫面時，百分比條展開
+new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting) {
+    skillList.classList.add("show");
+  }
+}).observe(skillList);
