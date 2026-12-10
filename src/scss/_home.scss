@@ -1,0 +1,72 @@
+// 首頁
+@use "variable" as *;
+
+#home {
+  display: flex;
+  flex-wrap: wrap-reverse; // 畫面太窄時，照片換到上面
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  gap: 48px;
+}
+
+// 左側圖示
+.home-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  a {
+    display: flex;
+    padding: 10px;
+    border: 2px solid $navy;
+    border-radius: 50%;
+
+    &:hover {
+      background-color: $sky;
+      border-color: $sky;
+    }
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: $navy;
+    stroke-width: 2;
+  }
+}
+
+// 左邊文字區塊
+.home-text {
+  h1 {
+    margin: 0 0 16px;
+    font-size: 48px;
+    line-height: 1.2;
+  }
+
+  p {
+    margin: 0 0 8px;
+    font-size: 18px;
+  }
+
+  .button {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 12px 24px;
+    color: $white;
+    background-color: $navy;
+    border-radius: 6px;
+    text-decoration: none;
+
+    &:hover {
+      color: $navy;
+      background-color: $sky;
+    }
+  }
+}
+
+// 右邊照片
+.home-photo {
+  width: 320px;
+}

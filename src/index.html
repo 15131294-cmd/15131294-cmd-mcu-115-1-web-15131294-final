@@ -26,13 +26,30 @@
     <main>
       <!-- 首頁 -->
       <section id="home">
-        <img src="images/avatar.svg" alt="簡嫚均的頭像" />
-        <h1>Hi, I'm 簡嫚均</h1>
-        <p>銘傳大學資訊管理學系學生</p>
-        <p>正在學習程式設計與網頁開發。</p>
-        <a href="#" data-link="github" target="_blank">GitHub</a>
-        <a href="#" data-link="email">Email</a>
-        <a href="#" data-link="resume">Download Resume</a>
+        <!-- 左側圖示 -->
+        <div class="home-icons">
+          <a href="#" data-link="github" target="_blank" aria-label="GitHub">
+            <svg viewBox="0 0 24 24">
+              <path d="M8 6l-6 6 6 6M16 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="#" data-link="email" aria-label="Email">
+            <svg viewBox="0 0 24 24">
+              <path d="M3 5h18v14H3zM3 6l9 7 9-7" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- 左邊文字區塊 -->
+        <div class="home-text">
+          <h1>Hi, I'm 簡嫚均</h1>
+          <p>銘傳大學資訊管理學系學生</p>
+          <p>正在學習程式設計與網頁開發。</p>
+          <a class="button" href="#" data-link="resume">Download Resume</a>
+        </div>
+
+        <!-- 右邊照片 -->
+        <img class="home-photo" src="images/avatar.svg" alt="簡嫚均的頭像" />
       </section>
 
       <!-- 關於我：步驟 9 補內容 -->

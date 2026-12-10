@@ -1,6 +1,7 @@
 // 樣式總入口
 @use "variable" as *;
 @use "header";
+@use "home";
 
 * {
   box-sizing: border-box;
