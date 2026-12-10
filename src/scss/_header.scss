@@ -1,29 +1,63 @@
-// 導覽列：先做能操作的版本，步驟 7 再美化
+// 導覽列
 @use "variable" as *;
 
 #header {
   position: fixed;
   top: 0;
   left: 0;
+  z-index: 10;
   width: 100%;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  padding: 8px 24px;
+  padding: 12px 24px;
   background-color: $white;
+  border-bottom: 2px solid transparent;
+
+  // 離開首頁時的分隔線
+  &.scrolled {
+    border-bottom-color: $sky;
+  }
+
+  // 左邊的姓名
+  > a {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+  }
 
   ul {
     display: flex;
-    gap: 20px;
+    align-items: center;
+    gap: 24px;
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  nav a.active {
-    color: $sky;
-    font-weight: bold;
+  // 導覽項目
+  nav a {
+    text-decoration: none;
+
+    &.active {
+      color: $sky;
+      font-weight: bold;
+    }
+  }
+
+  // 下載按鈕
+  nav a[data-link="resume"] {
+    display: inline-block;
+    padding: 8px 16px;
+    color: $white;
+    background-color: $navy;
+    border-radius: 6px;
+
+    &:hover {
+      color: $navy;
+      background-color: $sky;
+    }
   }
 }
 

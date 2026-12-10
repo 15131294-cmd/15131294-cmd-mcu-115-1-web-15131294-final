@@ -51,6 +51,9 @@ function updateNav() {
   navLinks.forEach((link) => {
     link.classList.toggle("active", link.hash === "#" + currentId);
   });
+
+  // 離開首頁時顯示分隔線
+  header.classList.toggle("scrolled", currentId !== "home");
 }
 
 window.addEventListener("scroll", updateNav);
