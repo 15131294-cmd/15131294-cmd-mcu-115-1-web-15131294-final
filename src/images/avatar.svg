@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <!-- 占位頭像，之後換成自己的照片 -->
+  <circle cx="120" cy="120" r="120" fill="#38bdf8" />
+  <circle cx="120" cy="95" r="45" fill="#ffffff" />
+  <path d="M45 205 C55 135 185 135 195 205 C150 245 90 245 45 205 Z" fill="#ffffff" />
+</svg>
