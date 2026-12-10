@@ -1,0 +1,58 @@
+// 關於我
+@use "variable" as *;
+
+#about h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+// 左右兩欄
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 48px;
+
+  > * {
+    flex: 1 1 280px;
+    max-width: 440px;
+  }
+}
+
+// 自我介紹卡片
+.about-card {
+  padding: 24px 32px;
+  border: 1px solid $sky;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba($navy, 0.1);
+}
+
+// 教育背景時間軸
+.education {
+  ul {
+    margin: 0;
+    padding: 0 0 0 24px;
+    border-left: 2px solid $sky;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+
+    // 時間軸上的圓點符號
+    &::before {
+      content: "";
+      position: absolute;
+      top: 6px;
+      left: -32px;
+      width: 14px;
+      height: 14px;
+      background-color: $sky;
+      border-radius: 50%;
+    }
+  }
+
+  span {
+    display: block;
+  }
+}
