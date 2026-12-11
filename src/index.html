@@ -86,8 +86,57 @@
         <ul id="skill-list"></ul>
       </section>
       <!-- 作品集：步驟 11 補內容 -->
-      <section id="portfolio"><h2>Portfolio</h2></section>
+      <section id="portfolio">
+        <h2>Portfolio</h2>
+        <!-- 作品清單：要新增作品，複製一整個 article -->
+        <div class="work-list">
+          <article class="work-card">
+            <img src="images/work.svg" alt="" />
+            <h3>本作品集網站</h3>
+            <p>動態網頁程式設計期末作業。</p>
+            <button type="button">查看詳情</button>
+            <p class="work-detail" hidden>
+              使用 HTML、Sass、JavaScript
+              製作，包含手機選單、技能百分比條與作品詳情視窗。
+            </p>
+          </article>
 
+          <article class="work-card">
+            <img src="images/work.svg" alt="" />
+            <h3>個人圖書館</h3>
+            <p>用來激勵自己讀書的作品。</p>
+            <button type="button">查看詳情</button>
+            <p class="work-detail" hidden>目前沒有紀錄</p>
+          </article>
+
+          <article class="work-card">
+            <img src="images/work.svg" alt="" />
+            <h3>資料整理工具</h3>
+            <p>用 BERT 與公開資料集收集、檢查、整理資料。</p>
+            <button type="button">查看詳情</button>
+            <p class="work-detail" hidden>目前沒有紀錄</p>
+          </article>
+
+          <article class="work-card">
+            <img src="images/work.svg" alt="" />
+            <h3>直播背景</h3>
+            <p>用 YOLO 搭配機率挑選動畫。</p>
+            <button type="button">查看詳情</button>
+            <p class="work-detail" hidden>目前沒有紀錄</p>
+          </article>
+        </div>
+
+        <!-- 作品詳情視窗：內容由 main.js 填入 -->
+        <dialog id="work-dialog">
+          <div class="dialog-content">
+            <h3></h3>
+            <p></p>
+            <form method="dialog">
+              <button>關閉</button>
+            </form>
+          </div>
+        </dialog>
+      </section>
       <!-- 聯絡：步驟 14 補內容（最後做，最簡單版） -->
       <section id="contact"><h2>Contact</h2></section>
     </main>

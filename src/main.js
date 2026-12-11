@@ -81,3 +81,23 @@ new IntersectionObserver((entries) => {
     skillList.classList.add("show");
   }
 }).observe(skillList);
+
+// 5. 作品詳情視窗
+const workDialog = document.querySelector("#work-dialog");
+
+document.querySelectorAll(".work-card").forEach((card) => {
+  card.querySelector("button").addEventListener("click", () => {
+    workDialog.querySelector("h3").textContent =
+      card.querySelector("h3").textContent;
+    workDialog.querySelector("p").textContent =
+      card.querySelector(".work-detail").textContent;
+    workDialog.showModal(); // 按 Esc 會自動關閉
+  });
+});
+
+// 點視窗外面也能關閉
+workDialog.addEventListener("click", (event) => {
+  if (event.target === workDialog) {
+    workDialog.close();
+  }
+});
