@@ -1,0 +1,81 @@
+// 平板與手機版面（要放在 style.scss 的最後一個 @use）
+
+// 平板與手機：1024px 以下
+@media (max-width: 1024px) {
+  // 首頁改上下排列
+  #home {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .home-photo {
+    order: -1; // 照片移到最上面
+    width: 240px;
+  }
+
+  .home-icons {
+    order: 1; // 圖示移到最下面
+    flex-direction: row;
+  }
+
+  // 關於我改上下排列
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+
+    > * {
+      flex: none;
+      width: 100%;
+      max-width: 560px;
+    }
+  }
+
+  // 技術兩欄、作品兩張一列
+  #skill-list,
+  .work-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #header ul {
+    gap: 16px;
+  }
+}
+
+// 手機：767px 以下
+@media (max-width: 767px) {
+  .home-photo {
+    width: 180px;
+  }
+
+  .home-text {
+    width: 100%;
+
+    h1 {
+      font-size: 32px;
+    }
+
+    // 按鈕填滿寬度
+    .button {
+      display: block;
+    }
+  }
+
+  // 單欄
+  #skill-list,
+  .work-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #header ul {
+    align-items: stretch;
+    gap: 8px;
+    text-align: center;
+
+    a[data-link="resume"] {
+      display: block;
+    }
+  }
+}
