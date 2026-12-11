@@ -138,7 +138,31 @@
         </dialog>
       </section>
       <!-- 聯絡：步驟 14 補內容（最後做，最簡單版） -->
-      <section id="contact"><h2>Contact</h2></section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="contact-links">
+          <a href="#" data-link="email">Email</a>
+          <a href="#" data-link="github" target="_blank">GitHub</a>
+        </p>
+
+        <!-- 表單只檢查欄位，不會寄出 -->
+        <form id="contact-form">
+          <label>
+            姓名
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            訊息
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button>送出</button>
+          <p id="form-result"></p>
+        </form>
+      </section>
     </main>
 
     <!-- 頁尾：步驟 12 補內容 -->

@@ -101,3 +101,12 @@ workDialog.addEventListener("click", (event) => {
     workDialog.close();
   }
 });
+
+// 6. 聯絡表單：欄位由瀏覽器檢查，通過後只顯示提示
+const contactForm = document.querySelector("#contact-form");
+
+contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  document.querySelector("#form-result").textContent =
+    "欄位檢查通過。本網站不會寄出訊息，請用 Email 聯絡我。";
+});
